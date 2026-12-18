@@ -1,3 +1,15 @@
+<p align="center"><img src="docs/site/logo.svg" alt="Lua API Template logo" width="88"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/LuaApiTemplate/">Open the project page →</a></strong></p>
+
+<p align="center">🎬 <img src="docs/site/preview.gif" alt="Lua API Template: browser explorer preview, not a running backend" width="760"></p>
+
+## 🌐 Project page
+
+The [project page](https://brianlukonsolo.github.io/LuaApiTemplate/) explains the implementation and includes a browser-only explorer. It does not connect to a running backend. GitHub Pages publishes the `docs/` folder from `main`, without a build step.
+
+---
+
 # Lua API Template
 
 A small Lua API service template that runs in Docker and uses maintained Lua libraries for HTTP parsing, stream handling, TLS support dependencies, and JSON encoding.
